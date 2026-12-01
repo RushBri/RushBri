@@ -1,4 +1,4 @@
-# Hi, I'm [Your Name] 👋
+# Hi, I'm Bri 👋
 
 **Denison University student-athlete alum** | **BA in Computer Science** | she/her
 
