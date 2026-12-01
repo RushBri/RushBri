@@ -34,5 +34,5 @@ I'm actively looking for roles where I can build with Python and Django. If you 
 
 ## 📫 Let's Connect
 
-- 💼 LinkedIn: [your-linkedin-url](https://linkedin.com/in/your-handle)
-- 📧 Email: your.email@example.com
+- 💼 LinkedIn: www.linkedin.com/in/brianna-gonzalez-3a5478310
+- 📧 Email: gonzal_b1@denison.edu
